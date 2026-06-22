@@ -1,0 +1,14 @@
+{
+  "name": "mkt-team-flow",
+  "version": "0.0.0",
+  "license": "MIT",
+  "private": true,
+  "workspaces": [
+    "artifacts/uapp-portal"
+  ],
+  "scripts": {
+    "dev": "npm --workspace @workspace/uapp-portal run dev",
+    "build": "npm --workspace @workspace/uapp-portal run build",
+    "typecheck": "npm --workspace @workspace/uapp-portal run typecheck"
+  }
+}
